@@ -1,0 +1,28 @@
+name: Build LouieScript
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: see shit
+        uses: actions/checkout@v4
+
+      - name: cmake fu
+        run: cmake -S . -B build
+
+      - name: make
+        run: cmake --build build
+
+      - name: ex see
+        run: ls -la build/louiescript
+      - name: say something
+        run: echo "work"
+        
+        
