@@ -1,0 +1,32 @@
+name: for worst os that android no use
+
+on: [push]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: see rep
+        uses: actions/checkout@v4
+
+      - name: make
+        run: |
+          cmake -B build
+          cmake --build build --config Release
+
+      - name: up
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: LouieScript-Windows
+          path: build/Release/*.exe
+
+      - name: check working
+        if: success()
+        run: echo ".working(); true"
+
+      - name: check not working
+        if: failure()
+        run: echo ".working(); false"
+

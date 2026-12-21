@@ -3,8 +3,8 @@
 #include <string>
 
 namespace util1{
-    int where(std::string findd){
-      return find(findd);
+    int where(std::string txt,std::string findd){
+      return txt.find(findd);
     }
     std::string getStr(std::string text, int a){
       std::string sub = text.substr(a);
