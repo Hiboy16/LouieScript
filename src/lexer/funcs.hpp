@@ -1,7 +1,8 @@
+#pragma once
 #include <iostream>
 #include <string>
 
-namespace lexer{
+namespace util1{
     int where(std::string findd){
       return find(findd);
     }
