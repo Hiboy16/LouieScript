@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+
+namespace lexer{
+    int where(std::string findd){
+      return find(findd);
+    }
+    std::string getStr(std::string text, int a){
+      std::string sub = text.substr(a);
+      return sub;
+    }
+    enum class TokenType = {
+      IDENTIFIER,
+      INT,
+      ASSN,
+      Eof, // Macro c++ hate EOF so Eof
+      EOL,
+      TYPE,
+      COMMENT, 
+   };
+    
+    struct Token{
+      TokenType Type;
+      std::string Val;
+};
+}
