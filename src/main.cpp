@@ -1,6 +1,8 @@
 #include <iostream>
+#include <string>
+#include "lexer/funcs.hpp"
 
-int main(int argc, char** argv)
+int main()
 {
 	std::cout << "LouieScript Help for options\n";
 	while(true)
@@ -13,7 +15,12 @@ int main(int argc, char** argv)
 			* W.I.P
 			* Ignore file for now
 			*/
-			std::cout << "None! Exept help!\n";
+			std::cout << "~ help \n";
+			std::cout << "~ exit \n";
+		}
+		if(inp == "exit")
+		{
+			break;
 		}
 	}
 	return 0;
