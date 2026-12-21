@@ -10,7 +10,7 @@ namespace util1{
       std::string sub = text.substr(a);
       return sub;
     }
-    enum class TokenType = {
+    enum class TokenType  {
       IDENTIFIER,
       INT,
       ASSN,
