@@ -19,7 +19,24 @@ namespace util1{
       TYPE,
       COMMENT, 
    };
-    
+   std::vector<std::string> keywords = {
+		"int",
+		"list",
+		"char",
+		"double",
+		"def",
+		"template",
+		"<",
+		">",
+		"(",
+		")",
+		"()",
+		".",
+		"/!",
+		"!\",
+		"\"",
+		"\"\""
+  };
     struct Token{
       TokenType Type;
       std::string Val;
